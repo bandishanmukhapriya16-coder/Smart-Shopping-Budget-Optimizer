@@ -168,9 +168,9 @@ This project demonstrates the differences in:
 
 **Domain:** Algorithm Design and Optimization
 
-**Repository:** Add your GitHub repository URL here.
+**Repository:** https://github.com/bandishanmukhapriya16-coder/Smart-Shopping-Budget-Optimizer.git
 
-**Live Demo:** Add your Netlify deployment URL here.
+**Live Demo:** https://smart-shoppingbudgetoptimizer.netlify.app
 
 ---
 
